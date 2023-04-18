@@ -7,7 +7,7 @@
   - [User tests](Home/User tests)
   - [System](Home/System)
     - [Source code](Home/System/Source Code)
-    - [Testing](Home/System/Testing and CI)
+    - [Testing and CI](Home/System/Testing and CI)
     - [Installation Guide](Home/System/Installation Guide)
     - [Class diagrams](Home/System/Class Diagrams)
     - [Project structure](Home/System/Project Structure)
