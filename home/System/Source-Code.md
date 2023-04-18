@@ -1,1 +1,0 @@
-The source code is to be found in the [**repository**](https://gitlab.stud.idi.ntnu.no/G1-06/idatt-1002-2022-1-06/-/tree/master)
