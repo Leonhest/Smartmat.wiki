@@ -1,1 +1,0 @@
-![Project_structure](uploads/ba5259177d052e7084e3cb9fb0aa4abf/Project_structure.png)
