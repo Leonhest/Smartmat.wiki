@@ -1,4 +1,0 @@
-[Domain model](uploads/8dd15c51d4b2c04e71a88fe214de9e5d/HandballAppDomainModel_fianlprod.png)
-
-![HandballAppDomainModel_fianlprod](uploads/8dd15c51d4b2c04e71a88fe214de9e5d/HandballAppDomainModel_fianlprod.png)
-<br>
