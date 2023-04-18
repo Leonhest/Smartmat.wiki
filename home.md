@@ -1,6 +1,6 @@
-### IDATT1002
+### IDATT2106
 
-# Group 1-06<br>
+# Group 6<br>
 ### MEMBERS:
 - Eirik Elvestad
 - Leon Hesthaug
