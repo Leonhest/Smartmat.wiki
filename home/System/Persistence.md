@@ -1,1 +1,0 @@
-Persistent data stemming from the application is stored locally <br> on the users computer as a file using serialization. This in practice means that once the <br> user logs out, for instance after creating or editing a tournament, a .ser file is <br> be created in the resource folder of the system. At program start these files will<br> be loaded for further use.  
