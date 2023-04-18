@@ -1,1 +1,1 @@
-- [Vision document](uploads/73720bf8d40db4c637a3cd42515fe0db/Vision_1-06.docx.pdf)
+- [Vision document](uploads/f534538ca5c1bef51eeb1a4ed084b2fb/Visjonsdokument_2023.pdf)
