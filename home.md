@@ -1,4 +1,4 @@
-### IDATT2106
+### IDATT1002
 
 # Group 1-06<br>
 ### MEMBERS:
