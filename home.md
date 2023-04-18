@@ -10,7 +10,7 @@
 - Tomas Beranek
 - Eilert Werner Hansen
 
-### Table of content
+### Table of contents
 - [Vision document](Home/Vision document)
 - [Requirement specification](Home/Requirements)
 - [System documentation](Home/System)
