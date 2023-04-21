@@ -3,7 +3,7 @@
   - [Requirements](Home/Requirements)
     - [Domain model](Home/Requirements/Domain model)
     - [User stories](Home/Requirements/User stories)
-      - [User story 1](Home/Requirements/User stories/User story 001)
+      - [User story 001](Home/Requirements/User stories/User story 001)
   - [User tests](Home/User tests)
   - [System](Home/System)
     - [Source code](Home/System/Source Code)
