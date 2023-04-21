@@ -1,1 +1,1 @@
-Temp
+The source code is to be found in the [**repository**](https://gitlab.stud.idi.ntnu.no/gruppe-06/idatt2106_2023_6)
