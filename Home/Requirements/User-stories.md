@@ -1,4 +1,3 @@
-- [User story 1](Home/Requirements/User stories/User story 1)
 - [User story 001](Home/Requirements/User stories/User story 001)
 - [User story 002](Home/Requirements/User stories/User story 002)
 - [User story 003](Home/Requirements/User stories/User story 003)
