@@ -16,7 +16,7 @@
 <tr>
 <td>
 
-<div>Vanlig bruker</div></td>
+<div>Begrenset bruker</div></td>
 <td>
 
 <div>
