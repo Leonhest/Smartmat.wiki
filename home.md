@@ -3,10 +3,10 @@
 # Group 6<br>
 ### MEMBERS:
 - Eirik Elvestad
-- Leon Hesthaug
+- Leon Egeberg Hesthaug
 - Trym Hamer Gudvangen
 - Beka Daniel Bonsa
-- Brage Kvamme
+- Brage Halvorsen Kvamme
 - Tomas Beranek
 - Eilert Werner Hansen
 
