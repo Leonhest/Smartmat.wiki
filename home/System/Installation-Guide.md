@@ -1,1 +1,1 @@
-Temp
+Installation is not necessary. The app is running on the website: smartmat.me 
