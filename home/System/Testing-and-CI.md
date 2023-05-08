@@ -68,3 +68,19 @@ e2e-test-frontend-job:
 ``` 
 
 This block both builds and tests the backend and frontend part of the application through compilation, unit-tests, integration tests and end-to-end tests
+<br>
+The javadoc is also deployed to gitlab pages on merge to development using this pipline code block: <br>
+
+```yaml
+pages:
+  stage: deploy
+  script:
+  - mkdir .public
+  - cp -r javadoc/* .public
+  - mv .public public
+  artifacts:
+    paths:
+    - public
+  only:
+  - development
+```
