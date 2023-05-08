@@ -16,3 +16,6 @@
 ![dto-stat-class-diagram](uploads/93abf62c1ad61911be9378848a51c9ee/dto-stat-class-diagram.png)
 ### Users: <br>
 ![dto-users-class-diagram](uploads/1d91c89c27072711349cbc71b6002563/dto-users-class-diagram.png)
+
+## Exception: <br>
+![exception-class-diagram](uploads/bfa9d62f3dad8a8a3bb43f9b7a2b6d00/exception-class-diagram.png)
