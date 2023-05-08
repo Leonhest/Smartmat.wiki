@@ -19,3 +19,6 @@
 
 ## Exception: <br>
 ![exception-class-diagram](uploads/bfa9d62f3dad8a8a3bb43f9b7a2b6d00/exception-class-diagram.png)
+
+## Mapper: <br>
+![mapper-class-diagram](uploads/79afaff64a8d39c8d3d9835bd7de69c8/mapper-class-diagram.png)
