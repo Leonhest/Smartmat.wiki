@@ -1,5 +1,8 @@
 Producing a single class diagram for an app of this scale is not realistic. Therefore a class diagram is created for each package/model of the backend [project structure](https://gitlab.stud.idi.ntnu.no/gruppe-06/idatt2106_2023_6/-/wikis/Home/System/Project%20Structure) 
 
+## Config: <br>
+![config-class-diagram](uploads/9816c126c81b4e6a4fc28f2bbf22cebe/config-class-diagram.png)
+
 ## Controllers: <br>
 ![controller-class-diagram](uploads/22f417038a2d2970dfca9f2851ddb7fa/controller-class-diagram.png)
 
