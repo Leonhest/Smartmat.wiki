@@ -14,5 +14,5 @@ The solid and dotted lines between tables defines whether the relationship is id
 - Dotted line - Non-identifying 
 <br>
 
-1: one
+1: one <br>
 1..*: one to many
