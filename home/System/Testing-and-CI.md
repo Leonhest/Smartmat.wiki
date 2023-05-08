@@ -27,6 +27,11 @@ cd backend
 ```
 
 ### Frontend: <br>
+Frontend test are performed using two different test models: 
+- Unit tests using Vitest
+- E2E test using cypress
+
+in out app the frontend unit test are testing the basic functionalities of the dpecific components. This can be functionalities such as button click, correct input expected or database mocking and testing api calls. The e2e test are used to further test the functionalites of the specific page.
 
 ## CI: <br>
 
