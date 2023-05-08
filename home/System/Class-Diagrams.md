@@ -31,3 +31,6 @@
 
 ## Service: <br>
 ![service-class-diagram](uploads/c301b6867e0bd8a26c9218d3f447d636/service-class-diagram.png)
+
+## Utils: <br>
+![utils-class-diagram](uploads/3df219483bb90c864eafb883fd3207a1/utils-class-diagram.png)
