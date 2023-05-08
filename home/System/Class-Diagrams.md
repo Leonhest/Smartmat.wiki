@@ -25,3 +25,6 @@
 
 ## Model: <br>
 ![model-class-diagram](uploads/d31638b32967e7fbdb09ebc870c9f9e3/model-class-diagram.png)
+
+## Repository: <br>
+![repo-class-diagram](uploads/ad8dd04940681514246f13a7ef99cf25/repo-class-diagram.png)
