@@ -12,7 +12,8 @@
 ### Clone the repository
 
 ```
-git clone -b development git@gitlab.stud.idi.ntnu.no:gruppe-06/idatt2106_2023_6.git```
+git clone -b development git@gitlab.stud.idi.ntnu.no:gruppe-06/idatt2106_2023_6.git
+```
 
 ### Run the backend
 
