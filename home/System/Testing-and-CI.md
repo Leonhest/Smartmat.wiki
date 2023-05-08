@@ -52,3 +52,5 @@ e2e-test-frontend-job:
     - npx cypress run --e2e
 
 ``` 
+
+This block both builds and tests the backend and frontend part of the application through compilation, unit-tests, integration tests and end-to-end tests
