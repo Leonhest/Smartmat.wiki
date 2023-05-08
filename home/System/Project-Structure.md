@@ -14,7 +14,7 @@
 - Vitest
 - Cypress
 #### Full list: <br>
-'''
+```
 "@dafcoe/vue-collapsible-panel": "^0.2.0",
     "@floating-ui/vue": "^1.0.0",
     "@fortawesome/fontawesome-free": "^6.4.0",
@@ -48,4 +48,5 @@
     "vue-router": "^4.1.6",
     "vue-shepherd": "^3.0.0",
     "vue3-storage": "^0.1.11",
-    "yup": "^1.1.1" '''
+    "yup": "^1.1.1" 
+```
