@@ -14,6 +14,18 @@ This provides wide coverage throughout classes:
 
 ![Screenshot_2023-05-08_at_17.19.02](uploads/d355c5561936d75ed0e90060e399fd23/Screenshot_2023-05-08_at_17.19.02.png)
 
+#### Run backend tests:
+1. Navigate to the `backend` directory
+
+```
+cd backend
+```
+2. Run tests 
+
+```
+./mvnw clean test
+```
+
 ### Frontend: <br>
 
 ## CI: <br>
