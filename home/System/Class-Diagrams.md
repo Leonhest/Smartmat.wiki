@@ -6,3 +6,13 @@
 ![dto-fridge-class-diagram](uploads/0882121de7911130dedae5f001016566/dto-fridge-class-diagram.png)
 ### Items: <br>
 ![dto-items-class-diagram](uploads/a10799c007b85b245195d6beefe7f2b1/dto-items-class-diagram.png)
+### Notification: <br>
+![dto-notification-class-diagram](uploads/85b45392038a29fdb5c86c95d7e82aea/dto-notification-class-diagram.png)
+### Recipe: <br>
+![dto-recipe-class-diagram](uploads/5823168a87765e26b8217e85086a9ca6/dto-recipe-class-diagram.png)
+### Security: <br>
+![dto-security-class-diagram](uploads/b9edcc47ae3381d12fd74edda2c20203/dto-security-class-diagram.png)
+### Stat: <br>
+![dto-stat-class-diagram](uploads/93abf62c1ad61911be9378848a51c9ee/dto-stat-class-diagram.png)
+### Users: <br>
+![dto-users-class-diagram](uploads/1d91c89c27072711349cbc71b6002563/dto-users-class-diagram.png)
