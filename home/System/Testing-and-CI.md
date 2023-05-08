@@ -1,5 +1,16 @@
 ## Testing: <br>
 ### Backend: <br>
+Backend test are performed using three different test models: 
+- Unit tests using JUnit 5. 
+- Integration tests using a test H2 database. 
+- Mock testing with MockMvc.
+
+In our app the unit tests are performed on the model classes with directly mapped to the database tables. <br>
+The integration tests are performed on the service classes which tests the underlying layers and connects to a H2 database that resets on each test. <br>
+The mock tests are performed on the Controllers and therefore mock the service classes so that the endpoints can be tested separately. 
+
+This provides wide coverage throughout classes:
+
 ### Frontend: <br>
 
 ## CI: <br>
