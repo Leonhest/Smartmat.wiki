@@ -22,3 +22,6 @@
 
 ## Mapper: <br>
 ![mapper-class-diagram](uploads/79afaff64a8d39c8d3d9835bd7de69c8/mapper-class-diagram.png)
+
+## Model: <br>
+![model-class-diagram](uploads/d31638b32967e7fbdb09ebc870c9f9e3/model-class-diagram.png)
