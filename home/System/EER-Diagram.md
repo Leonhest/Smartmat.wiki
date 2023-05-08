@@ -12,3 +12,7 @@ Recipes could also be considered another major table as it consists of several s
 The solid and dotted lines between tables defines whether the relationship is identifying or non-identifying. In other words whether the entity can be uniquely identified without a parent entity(Non-identifying).
 - Solid line - Identifying 
 - Dotted line - Non-identifying 
+<br>
+
+1: one
+1..*: one to many
