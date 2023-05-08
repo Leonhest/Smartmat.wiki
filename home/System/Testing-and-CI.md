@@ -10,6 +10,9 @@ The integration tests are performed on the service classes which tests the under
 The mock tests are performed on the Controllers and therefore mock the service classes so that the endpoints can be tested separately. 
 
 This provides wide coverage throughout classes:
+![Screenshot_2023-05-08_at_17.18.09](uploads/6b4e00ed27e00579e65f33007a6dafdf/Screenshot_2023-05-08_at_17.18.09.png)
+
+![Screenshot_2023-05-08_at_17.19.02](uploads/d355c5561936d75ed0e90060e399fd23/Screenshot_2023-05-08_at_17.19.02.png)
 
 ### Frontend: <br>
 
