@@ -15,7 +15,7 @@
 - Cypress
 #### Full list: <br>
 ```
-"@dafcoe/vue-collapsible-panel": "^0.2.0",
+    "@dafcoe/vue-collapsible-panel": "^0.2.0",
     "@floating-ui/vue": "^1.0.0",
     "@fortawesome/fontawesome-free": "^6.4.0",
     "@fortawesome/fontawesome-svg-core": "^6.4.0",
