@@ -28,3 +28,6 @@
 
 ## Repository: <br>
 ![repo-class-diagram](uploads/ad8dd04940681514246f13a7ef99cf25/repo-class-diagram.png)
+
+## Service: <br>
+![service-class-diagram](uploads/c301b6867e0bd8a26c9218d3f447d636/service-class-diagram.png)
