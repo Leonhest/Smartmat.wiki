@@ -1,5 +1,5 @@
 ```
-## Installation is not strictly necessary. The app is running on the website: [smartmat.me](https://smartmat.me)
+### Installation is not strictly necessary. The app is running on the website: [smartmat.me](https://smartmat.me)
 ```
 ## Prerequisites
 
