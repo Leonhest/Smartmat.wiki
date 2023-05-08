@@ -4,7 +4,7 @@
 There are three main tables that provide the basis for many of the other table and linking tables in this ER-diagram: 
 - Items
 - Fridge
-- Users
+- Users <br>
 These three provide foreign keys for many of the other tables and as such stand at the core of this model. 
 Recipes could also be considered another major table as it consists of several subtables and linking tables.  
 <br>
