@@ -1,6 +1,7 @@
 
 ### Installation is not strictly necessary. The app is running on the website: [smartmat.me](https://smartmat.me)
-</hr>
+<hr>
+
 ## Prerequisites
 
 - Java 17
