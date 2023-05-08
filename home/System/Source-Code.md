@@ -1,5 +1,4 @@
 - The source code is to be found in the [repository](https://gitlab.stud.idi.ntnu.no/gruppe-06/idatt2106_2023_6)
-<br>
 - The javadoc for the backend can be found here: [Gitlab Pages](https://gruppe-06.pages.stud.idi.ntnu.no/idatt2106_2023_6)
 <br>
 - The swagger documentation for the REST endpoints can be found here: <br>
