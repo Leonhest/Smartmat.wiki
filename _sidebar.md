@@ -4,7 +4,7 @@
   - [Requirements](Home/Requirements)
     - [Domain model](Home/Requirements/Domain model)
     - [User stories](Home/Requirements/User stories)
-  - [User tests](Home/Usability-tests)
+  - [Usability tests](Home/Usability-tests)
   - [System](Home/System)
     - [Source code](Home/System/Source Code)
     - [Testing and CI](Home/System/Testing and CI)
