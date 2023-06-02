@@ -1,2 +1,2 @@
-- [Domain model](Home/Requirements/Domain-Model)
-- [User stories](Home/Requirements/User-stories)
+- [Domain model](Domain-Model)
+- [User stories](User-stories)
