@@ -1,7 +1,7 @@
 [Home](Home)
   - [Vision document](Home/Vision-document)
   - [Gitlab Pages](https://gruppe-06.pages.stud.idi.ntnu.no/idatt2106_2023_6)
-  - [Requirements](Home/Requirements)
+  - [Requirements](Requirements)
     - [Domain model](Home/Requirements/Domain-model)
     - [User stories](Home/Requirements/User-stories)
       - [User story 001](Home/Requirements/User-stories/User-story-001)
