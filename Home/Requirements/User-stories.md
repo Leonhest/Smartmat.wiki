@@ -1,5 +1,4 @@
-[User story 001](User-story-001)
-
+[User story 001](User-story-001)<br>
 [User story 002](User-story-002)
 [User story 003](User-story-003)
 [User story 004](User-story-004)
